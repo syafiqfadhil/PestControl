@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PestControl", "PestControl.csproj", "{579E1D4E-ED37-4781-AEBE-EE80AE0367D7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{579E1D4E-ED37-4781-AEBE-EE80AE0367D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{579E1D4E-ED37-4781-AEBE-EE80AE0367D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{579E1D4E-ED37-4781-AEBE-EE80AE0367D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{579E1D4E-ED37-4781-AEBE-EE80AE0367D7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1181D5D4-6FF2-4851-B689-B27AFC9CC805}
+	EndGlobalSection
+EndGlobal
